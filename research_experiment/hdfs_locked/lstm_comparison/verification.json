@@ -1,0 +1,10 @@
+{
+  "test_rows": 86259,
+  "threshold_roundtrip_ties": {
+    "if_sequence": 0,
+    "if_sequence_timing": 0,
+    "latency_baseline": 40,
+    "lstm_sequence": 0
+  },
+  "binary_predictions_and_reported_metrics_verified": true
+}

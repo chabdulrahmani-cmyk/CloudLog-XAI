@@ -1,0 +1,24 @@
+{
+  "verification": "PASS",
+  "candidate_archive_sha256": "fb624b75ae5cf668835170b3df5ee9c5e6485a30be12be3be6a93b0d45ce6630",
+  "python": "3.12.10 x64 Windows",
+  "setup": "Fresh extracted archive in separate folder, newly created .venv, requirements.txt installed, pip check found no broken requirements. Cached wheels may have been reused by pip; environment was new.",
+  "app_tests_passed": 28,
+  "pipeline_tests_passed": 4,
+  "warnings": "15 dependency deprecation warnings in app tests; no failures",
+  "api_replay": {
+    "cloudtrail_total": 4263,
+    "cloudtrail_flagged": 327,
+    "cloudtrail_shap_features": 14,
+    "hdfs_replayed": 3000,
+    "decision_mismatches": 0,
+    "checks": 13
+  },
+  "optional_qwen": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "generated": true,
+    "seconds": 32.61,
+    "scope": "Source launcher optional Qwen mode, genuine local HDFS response using existing separately installed checkpoint; portable release had both local-module replies."
+  },
+  "compaction": "Compact alternative excludes only three duplicate training-evidence CSVs, not runnable code/model/samples/test assets. Full release includes all three. No external machine tested."
+}

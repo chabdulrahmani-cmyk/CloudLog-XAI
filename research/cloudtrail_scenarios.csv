@@ -1,0 +1,5 @@
+scenario,total,detected,recall,rule_detected
+brute_force,60,60,1.0,50
+data_exfiltration,125,120,0.96,80
+privilege_escalation,25,25,1.0,25
+unusual_hour,40,40,1.0,40

@@ -1,0 +1,20 @@
+{
+  "if_sequence_timing": {
+    "rows": 1000,
+    "max_absolute_score_delta": 5.551115123125783e-17,
+    "prediction_mismatches": 0,
+    "source": "locked held-out thesis predictions"
+  },
+  "if_sequence": {
+    "rows": 1000,
+    "max_absolute_score_delta": 5.551115123125783e-17,
+    "prediction_mismatches": 0,
+    "source": "locked held-out thesis predictions"
+  },
+  "lstm_sequence": {
+    "rows": 1000,
+    "max_absolute_score_delta": 4.961683939264105e-07,
+    "prediction_mismatches": 0,
+    "source": "locked held-out thesis predictions"
+  }
+}

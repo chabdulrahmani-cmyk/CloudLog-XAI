@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "final_test_seed": 73,
+  "profile_events": 2267,
+  "model_train_events": 9072,
+  "train": 11339,
+  "validation": 3232,
+  "test": 4263,
+  "test_anomalies": 250,
+  "contamination": 0.02,
+  "threshold": 0.6141873095736231,
+  "data_sha256": {
+    "train.json": "6c4e4b8795c682a98223e388dba1a5dad15b6a357f9cbfff33f77edb809efb47",
+    "validation.json": "ed381d06b98ee4cdc035b15c1a20577abf6faf8d884155b589867deea1a3fb6b",
+    "final_test.json": "c1892985e2e0e3390b0a45a5eb742648d62e0768ac932ac116a73b4a0da78627",
+    "final_test_labels.csv": "2498868b57cf1043f1caa00c2b2ea08cf7210861cc49f49f07039240e3ed32eb"
+  },
+  "shap_sign": "positive increases negative expected path length; monotonic increase in anomaly score",
+  "rule": "one or more preset rules triggered; PR-AUC uses total rule count"
+}

@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-12-23T00:06:44.4261488+05:00",
+  "run": "48be8b542fd144a1b93cebaaccd20493",
+  "health": {
+    "status": "ok",
+    "name": "CloudLog XAI"
+  },
+  "events": 4263,
+  "anomalies": 327,
+  "threshold": 0.6141873095736231,
+  "detail_shap_features": 14,
+  "csv_status": 200,
+  "pdf_status": 200,
+  "container_status": [
+    {
+      "Command": "\"uvicorn app.api:appΓÇª\"",
+      "CreatedAt": "2026-12-23 00:06:15 +0500 PKT",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "ec0aae84a2ee",
+      "Image": "cloudlog-xai-api",
+      "Labels": "com.docker.compose.config-hash=fe270458d923ab71c90eb70f044230d5c9e2a14286808af7525fd4ee349b7a58,com.docker.compose.oneoff=False,com.docker.compose.project=cloudlog-xai,com.docker.compose.project.working_dir=C:\\Thesis\\CloudLog-XAI,com.docker.compose.service=api,com.docker.compose.version=5.8.1,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:d59a82bd7884ba972523d731602695e54998d5beac01384d2194750c479c6d4e,com.docker.compose.project.config_files=C:\\Thesis\\CloudLog-XAI\\docker-compose.yml,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/8000/tcp=127.0.0.1:8000",
+      "LocalVolumes": "1",
+      "Mounts": "cloudlog-xai_cΓÇª",
+      "Name": "cloudlog-xai-api-1",
+      "Names": "cloudlog-xai-api-1",
+      "Networks": "cloudlog-xai_default",
+      "Ports": "127.0.0.1:8000->8000/tcp",
+      "Project": "cloudlog-xai",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 8000,
+          "PublishedPort": 8000,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "29 seconds ago",
+      "Service": "api",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 27 seconds"
+    },
+    {
+      "Command": "\"/docker-entrypoint.ΓÇª\"",
+      "CreatedAt": "2026-12-23 00:06:16 +0500 PKT",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "26f1aea70dfa",
+      "Image": "cloudlog-xai-frontend",
+      "Labels": "com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=C:\\Thesis\\CloudLog-XAI,com.docker.compose.version=5.8.1,desktop.docker.io/ports/80/tcp=127.0.0.1:5173,com.docker.compose.config-hash=38d63712ef3beccab2f44e987a4d1e50e024e8de639738215dd2036874e470a3,com.docker.compose.project=cloudlog-xai,com.docker.compose.project.config_files=C:\\Thesis\\CloudLog-XAI\\docker-compose.yml,com.docker.compose.service=frontend,desktop.docker.io/ports.scheme=v2,maintainer=NGINX Docker Maintainers <docker-maint@nginx.com>,com.docker.compose.container-number=1,com.docker.compose.depends_on=api:service_started:false,com.docker.compose.image=sha256:f6d1cd7861c030a26befbfe4f03079037e1cc54983df95272fa42b19ed91f80b",
+      "LocalVolumes": "0",
+      "Mounts": "",
+      "Name": "cloudlog-xai-frontend-1",
+      "Names": "cloudlog-xai-frontend-1",
+      "Networks": "cloudlog-xai_default",
+      "Ports": "127.0.0.1:5173->80/tcp",
+      "Project": "cloudlog-xai",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 80,
+          "PublishedPort": 5173,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "28 seconds ago",
+      "Service": "frontend",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 27 seconds"
+    }
+  ]
+}

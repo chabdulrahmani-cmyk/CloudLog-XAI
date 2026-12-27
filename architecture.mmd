@@ -1,0 +1,19 @@
+flowchart TD
+  U[Local React dashboard / 127.0.0.1:5173] <-->|Local requests| A[FastAPI / 127.0.0.1:8000]
+  A --> C[CloudTrail parser and rolling features]
+  C --> IF[Isolation Forest and validation-only threshold]
+  R[Known-normal reference] --> IF
+  A --> H[HDFS: frozen IF and LSTM models]
+  IF --> X[SHAP risk contributions and observed scores]
+  H --> X2[Signed SHAP or LSTM token-loss diagnostics]
+  X --> D[Local SQLite evidence and stored results]
+  X2 --> D
+  D --> A
+  D --> F[Fact cards and original deterministic answer]
+  F --> Q[Qwen3 local Ollama / private network]
+  Q --> G[Validate cited facts and numeric literals]
+  G -->|accepted| U
+  G -->|error or invalid| E[Verified deterministic fallback]
+  F --> E
+  E --> U
+  A --> EXP[CSV / PDF exports and research metrics]

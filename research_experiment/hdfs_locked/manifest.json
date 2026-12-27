@@ -1,0 +1,94 @@
+{
+  "created_utc": "2026-12-22T17:54:12.062970+00:00",
+  "dataset_sha256": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c",
+  "python": "3.12.10",
+  "sklearn": "1.6.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "seed": 42,
+  "target_validation_normal_fpr": 0.01,
+  "pilot": null,
+  "partitions": {
+    "train": {
+      "rows": 402543,
+      "fail": 11787
+    },
+    "validation": {
+      "rows": 86259,
+      "fail": 2526
+    },
+    "test": {
+      "rows": 86259,
+      "fail": 2525
+    }
+  },
+  "prior_pilot_reserved_to_train": true,
+  "train_normal_only": true,
+  "retrospective_block_classification": true,
+  "type_excluded": true,
+  "shap": {
+    "shap_version": "0.47.2",
+    "samples": 1000,
+    "target": "raw tree path length; not probability or calibrated anomaly score"
+  },
+  "elapsed_seconds": 60.101271867752075,
+  "models": {
+    "if_sequence": {
+      "threshold": 0.7012427916079806,
+      "accuracy": 0.9623923300757022,
+      "precision_anomaly": 0.1088139281828074,
+      "recall_anomaly": 0.039603960396039604,
+      "f1_anomaly": 0.05807200929152149,
+      "roc_auc": 0.9139906355983008,
+      "pr_auc_average_precision": 0.2086062466449985,
+      "fpr": 0.009780973081424511,
+      "tn": 82915,
+      "fp": 819,
+      "fn": 2425,
+      "tp": 100
+    },
+    "if_sequence_timing": {
+      "threshold": 0.6893456496602585,
+      "accuracy": 0.9610243568787025,
+      "precision_anomaly": 0.008225616921269096,
+      "recall_anomaly": 0.002772277227722772,
+      "f1_anomaly": 0.004146919431279621,
+      "roc_auc": 0.9129213584649362,
+      "pr_auc_average_precision": 0.22657768904257522,
+      "fpr": 0.010079537583299497,
+      "tn": 82890,
+      "fp": 844,
+      "fn": 2518,
+      "tp": 7
+    },
+    "latency_baseline": {
+      "threshold": 6.063511371612549,
+      "accuracy": 0.9728955819102935,
+      "precision_anomaly": 0.5543920884235021,
+      "recall_anomaly": 0.37742574257425743,
+      "f1_anomaly": 0.44910461828463716,
+      "roc_auc": 0.6353058613000575,
+      "pr_auc_average_precision": 0.32324895994160746,
+      "fpr": 0.009148016337449542,
+      "tn": 82968,
+      "fp": 766,
+      "fn": 1572,
+      "tp": 953
+    },
+    "always_normal": {
+      "threshold": 0.0,
+      "accuracy": 0.9707276921828447,
+      "precision_anomaly": 0.0,
+      "recall_anomaly": 0.0,
+      "f1_anomaly": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc_average_precision": 0.029272307817155313,
+      "fpr": 0.0,
+      "tn": 83734,
+      "fp": 0,
+      "fn": 2525,
+      "tp": 0
+    }
+  },
+  "limitation": "Stratified block-level random split, not temporal or external validation. Full trace and timing features cannot support an early-warning claim."
+}

@@ -1,0 +1,232 @@
+{
+  "verified_at": "2026-12-27T16:24:55.5645367+05:00",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "cloudtrail_run": "5120aa2e694d4e2bbe5154ef7e3fb939",
+  "total": 4263,
+  "anomalies": 327,
+  "score": 0.7769955414694514,
+  "threshold": 0.6141873095736231,
+  "hdfs_demo_run": "9e1582663ec94774a9987eed23b5e529",
+  "hdfs_demo_model": "if_sequence_timing",
+  "hdfs_demo_policy": "validation_normal_fpr_0.05",
+  "hdfs_demo_total": 1000,
+  "hdfs_demo_flagged": 72,
+  "hdfs_block_score": 0.7201203303039599,
+  "hdfs_threshold": 0.5659248823513734,
+  "tests": [
+    {
+      "name": "cloud event",
+      "elapsed_seconds": 16.74,
+      "response": {
+        "answer": "The ConsoleLogin event for analyst-15 was flagged. Score 0.777; threshold 0.614. Its largest positive contributions were:\n1. 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.\n2. Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.\n3. 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk. Factors that lowered risk included 0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk.\nThese contributions explain the model's decision, not a verified attack.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json",
+          "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+          "Principal: analyst-15 | source IP: 203.0.113.27",
+          "100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+          "Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+          "5 requests in the last five minutes. SHAP +1.483 increases anomaly risk.",
+          "0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk."
+        ],
+        "scope": "event",
+        "event_id": "syn-00022175",
+        "suggestions": [
+          "Why is this event unusual?",
+          "What does its score mean?",
+          "What should I investigate?"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "This event is unusual because it exceeded the score threshold (0.777 vs. 0.614) due to high-risk features: 100% errors, unknown source IP, 5 requests in five minutes, and 4 seconds since last event. These factors individually raised anomaly risk via positive SHAP contributions. The model flags unusual patterns, not confirmed attacks. The event's severity stems from feature deviations, not causality or attack probability.",
+        "llm_evidence": [
+          "run: CloudTrail run: 4,263 total events, 327 flagged, 3,936 not flagged. Score threshold 0.614. Reference: synthetic demonstration; flag rate 7.7%.",
+          "event: Selected event was flagged. Score 0.777; threshold 0.614; difference 0.163 above threshold. Not a probability of attack.",
+          "feature_1: 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+          "feature_2: Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+          "feature_3: 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk.",
+          "feature_4: Error indicator: yes. SHAP +1.066 increases anomaly risk.",
+          "feature_5: 4 seconds since prior event (capped at 24 hours). SHAP +0.977 increases anomaly risk.",
+          "feature_6: Read-only api indicator: no. SHAP +0.863 increases anomaly risk."
+        ]
+      }
+    },
+    {
+      "name": "cloud follow-up",
+      "elapsed_seconds": 17.27,
+      "response": {
+        "answer": "This event's anomaly score is 0.777, versus the decision threshold 0.614. It is flagged; its score is 0.163 above the threshold. The score ranks unusual behavior. It is not a probability of attack, severity rating, or independently confirmed compromise.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json",
+          "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+          "Principal: analyst-15 | source IP: 203.0.113.27",
+          "Score: 0.777; threshold: 0.614"
+        ],
+        "scope": "event",
+        "event_id": "syn-00022175",
+        "suggestions": [
+          "Why is this event unusual?",
+          "What does its score mean?",
+          "What should I investigate?"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The score measures how unusual an event is, not the chance of an attack. Higher scores mean more unusual behavior. SHAP values show how much each feature increases the anomaly risk on a negative path-length scale. A positive SHAP contribution raises the risk score. For example, 100% errors and unknown IP both significantly increase the score. The event's score of 0.777 exceeds the threshold of 0.614 by 0.163, indicating unusual activity, not confirmed malicious action.",
+        "llm_evidence": [
+          "method: Isolation Forest isolates unusual feature combinations. Higher anomaly score means more unusual. Positive SHAP contribution raises risk on the negative expected path-length scale; negative reduces risk. SHAP is not causal and neither score nor SHAP is attack probability.",
+          "global_1: Global mean absolute SHAP: five-minute request count = 0.530; magnitude, not direction.",
+          "global_2: Global mean absolute SHAP: five-minute data-read count = 0.521; magnitude, not direction.",
+          "global_3: Global mean absolute SHAP: read-only API indicator = 0.457; magnitude, not direction.",
+          "global_4: Global mean absolute SHAP: log(1 + seconds since previous event) = 0.351; magnitude, not direction.",
+          "event: Selected event was flagged. Score 0.777; threshold 0.614; difference 0.163 above threshold. Not a probability of attack.",
+          "feature_1: 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+          "feature_2: Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk."
+        ]
+      }
+    },
+    {
+      "name": "cloud overview",
+      "elapsed_seconds": 14.16,
+      "response": {
+        "answer": "In this run, 4,263 events were analyzed. 327 were flagged, 3,936 were not. The flag rate was 7.7%. The decision threshold is 0.614. This is the model's classification, not confirmed malicious activity.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json",
+          "Reference: Synthetic demonstration reference",
+          "Validation contamination target: 2.0%"
+        ],
+        "scope": "run",
+        "event_id": null,
+        "suggestions": [
+          "Summarize this analysis",
+          "What are the most important features?",
+          "Show the highest-risk event"
+        ],
+        "assistant_type": "Local evidence assistant",
+        "llm_status": "not_used"
+      }
+    },
+    {
+      "name": "unsupported question",
+      "elapsed_seconds": 4.28,
+      "response": {
+        "answer": "Select Explain beside a log event and then Ask XAI to discuss that event. You can also ask me for the run summary, global SHAP importance, or highest-risk event.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json"
+        ],
+        "scope": "run",
+        "event_id": null,
+        "suggestions": [
+          "Summarize this analysis",
+          "What are the most important features?",
+          "Show the highest-risk event"
+        ],
+        "assistant_type": "Local evidence assistant",
+        "llm_status": "not_used"
+      }
+    },
+    {
+      "name": "local guardrail",
+      "elapsed_seconds": 0.01,
+      "response": {
+        "answer": "I can explain the stored anomaly scores, observed features and safe investigation steps. I do not access credentials or execute instructions.",
+        "evidence": [],
+        "scope": "run",
+        "event_id": null,
+        "suggestions": [
+          "Why is this event unusual?",
+          "What does its score mean?",
+          "What should I investigate?"
+        ],
+        "assistant_type": "Local evidence assistant",
+        "llm_status": "blocked"
+      }
+    },
+    {
+      "name": "HDFS IF block",
+      "elapsed_seconds": 14.75,
+      "response": {
+        "answer": "Flagged as unusual. Score 0.7201; threshold 0.5659. Factors increasing risk: count_E26 = 9 (risk contribution +0.527); fraction_E11 = 0.0811 (risk contribution +0.513); event_count = 37 (risk contribution +0.443). Factors decreasing risk: fraction_E2 = 0 (risk contribution -0.044); count_E2 = 0 (risk contribution -0.039). SHAP explains model risk, not a proven fault or attack.",
+        "evidence": [
+          "HDFS run 9e158266 | if_sequence_timing | validation_normal_fpr_0.05",
+          "Block blk_-9182413948406078387",
+          "count_E26 = 9; SHAP +0.5266",
+          "fraction_E11 = 0.08108; SHAP +0.5134",
+          "event_count = 37; SHAP +0.4430",
+          "count_E23 = 0; SHAP +0.4410"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The block was flagged by the Isolation Forest model because it had high SHAP contributions from features like count_E26, fraction_E11, and event_count, all with positive values indicating elevated risk. The model's threshold was 0.5659, and the block's score (0.7201) exceeded it. These features suggest abnormal event patterns, but the flag is a model decision, not confirmed failure or attack.",
+        "llm_evidence": [
+          "run: The current HDFS analysis scored 1,000 completed blocks and flagged 72 (7.20%) at threshold 0.5659. These are model flags, not confirmed failures.",
+          "event: Selected block flagged. Score 0.7201; threshold 0.5659; events 37; latency 2.033e+04 (original units not established). Model is Isolation Forest.",
+          "feature_1: count_E26, value 9, SHAP +0.5266; raises risk.",
+          "feature_2: fraction_E11, value 0.08108, SHAP +0.5134; raises risk.",
+          "feature_3: event_count, value 37, SHAP +0.4430; raises risk.",
+          "feature_4: count_E23, value 0, SHAP +0.4410; raises risk.",
+          "feature_5: interval_count, value 36, SHAP +0.4220; raises risk.",
+          "feature_6: fraction_E21, value 0.08108, SHAP +0.4135; raises risk."
+        ]
+      }
+    },
+    {
+      "name": "HDFS historical benchmark",
+      "elapsed_seconds": 14.55,
+      "response": {
+        "answer": "On the full 86,259-block original holdout using this model and policy, precision was 28.19%, recall 66.02%, F1 39.51%, trapezoidal PR-AUC 0.2202, ROC-AUC 0.9129. This is the historical verified benchmark, not the current upload.",
+        "evidence": [
+          "HDFS run 9e158266 | if_sequence_timing | validation_normal_fpr_0.05",
+          "TP=1667, FP=4247, FN=858",
+          "Threshold was chosen on validation only"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The thesis results show 72 (7.20%) flagged blocks in the current HDFS analysis at threshold 0.5659—these are model flags, not confirmed failures. Training used 402,543 blocks (11,787 excluded), with validation-only threshold selection. The benchmark on the full holdout had 28.19% precision, 66.02% recall, F1 39.51%, PR-AUC 0.2202, and ROC-AUC 0.9129. Isolation Forest uses SHAP on isolation path length; LSTM uses token reconstruction loss. Model flags indicate anomaly likelihood, not actual attacks.",
+        "llm_evidence": [
+          "run: The current HDFS analysis scored 1,000 completed blocks and flagged 72 (7.20%) at threshold 0.5659. These are model flags, not confirmed failures.",
+          "training: The original experiment used 402,543 training blocks (11,787 failures excluded from normal-only fitting), 86,259 validation blocks and 86,259 locked holdout test blocks. Thresholds were selected using validation only. The original Isolation Forest models used sequence/timing statistics with Label, Type and BlockId excluded; the LSTM learned normal event-sequence reconstruction. This is retrospective block-level detection.",
+          "benchmark: On the full 86,259-block original holdout using this model and policy, precision was 28.19%, recall 66.02%, F1 39.51%, trapezoidal PR-AUC 0.2202, ROC-AUC 0.9129. This is the historical verified benchmark, not the current upload.",
+          "method: HDFS block-level research is separate from CloudTrail. Isolation Forest uses signed SHAP on negative expected isolation path length; positive raises risk. LSTM uses token reconstruction losses, not SHAP. Model flags are not confirmed failures or attacks."
+        ]
+      }
+    },
+    {
+      "name": "HDFS LSTM block",
+      "elapsed_seconds": 15.2,
+      "response": {
+        "answer": "Flagged as unusual. Mean masked token reconstruction loss 3.9570; threshold 2.0384. The LSTM was trained on normal event sequences. Positions with high token loss were harder for the model to reconstruct. These are token-loss diagnostics, not SHAP or evidence of a specific attack.",
+        "evidence": [
+          "HDFS run 6c47965d | lstm_sequence | max_f1_on_validation",
+          "Block blk_-9182413948406078387",
+          "Position 31: E25, token loss 8.3252",
+          "Position 33: E6, token loss 8.2395",
+          "Position 25: E6, token loss 8.2022",
+          "Position 22: E25, token loss 8.1998",
+          "Position 30: E18, token loss 8.0340"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The block was flagged by the LSTM Autoencoder model due to high reconstruction losses in specific sequence positions (31, 33, 25, 22), indicating anomalous event patterns. These losses are not SHAP values. The model's threshold (2.0384) was exceeded (score: 3.9570), triggering a flag. This is a model detection, not confirmed failure or attack. Investigation should compare the event sequence and timing with known-normal blocks and correlate with system logs.",
+        "llm_evidence": [
+          "run: The current HDFS analysis scored 1,000 completed blocks and flagged 20 (2.00%) at threshold 2.0384. These are model flags, not confirmed failures.",
+          "event: Selected block flagged. Score 3.9570; threshold 2.0384; events 37; latency 2.033e+04 (original units not established). Model is LSTM Autoencoder.",
+          "token_1: Sequence position 31, event E25, reconstruction loss 8.3252. Not SHAP.",
+          "token_2: Sequence position 33, event E6, reconstruction loss 8.2395. Not SHAP.",
+          "token_3: Sequence position 25, event E6, reconstruction loss 8.2022. Not SHAP.",
+          "token_4: Sequence position 22, event E25, reconstruction loss 8.1998. Not SHAP.",
+          "method: HDFS block-level research is separate from CloudTrail. Isolation Forest uses signed SHAP on negative expected isolation path length; positive raises risk. LSTM uses token reconstruction losses, not SHAP. Model flags are not confirmed failures or attacks.",
+          "investigate: Compare the complete event sequence and timing with similar known-normal blocks. Correlate with authorized system logs. High-contributing features or token losses are clues, not root-cause proof."
+        ]
+      }
+    }
+  ],
+  "ollama_ps": "NAME                             ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL               \r\nqwen3:4b-instruct-2507-q4_K_M    0edcdef34593    2.7 GB    15%/85% CPU/GPU    2048       llamacpp    14 minutes from now    \r\n",
+  "gpu": "Quadro T1000, 4096 MiB, 2301 MiB, 30 %\r\n",
+  "ports": "NAME                      IMAGE                                                                                   COMMAND                  SERVICE    CREATED          STATUS          PORTS\r\ncloudlog-xai-api-1        cloudlog-xai-api                                                                        \"uvicorn app.api:appΓÇª\"   api        2 minutes ago    Up 2 minutes    127.0.0.1:8000->8000/tcp\r\ncloudlog-xai-frontend-1   cloudlog-xai-frontend                                                                   \"/docker-entrypoint.ΓÇª\"   frontend   34 minutes ago   Up 34 minutes   127.0.0.1:5173->80/tcp\r\ncloudlog-xai-ollama-1     ollama/ollama@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5   \"/bin/ollama serve\"      ollama     7 minutes ago    Up 7 minutes    11434/tcp\r\n",
+  "internal_network": "true",
+  "model_ports": "{\"11434/tcp\":null}"
+}

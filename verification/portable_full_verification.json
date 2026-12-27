@@ -1,0 +1,114 @@
+{
+  "base_url": "http://127.0.0.1:58547",
+  "mode": "complete",
+  "checks": [
+    {
+      "check": "Portable server health",
+      "result": "PASS",
+      "detail": "CloudLog XAI Portable"
+    },
+    {
+      "check": "Built React frontend and JS served",
+      "result": "PASS",
+      "detail": "/assets/index-X0jVObwA.js"
+    },
+    {
+      "check": "Cross-site request protection",
+      "result": "PASS",
+      "detail": "403"
+    },
+    {
+      "check": "CloudTrail synthetic replay",
+      "result": "PASS",
+      "detail": {
+        "events": 4263,
+        "flags": 327,
+        "normal": 3936
+      }
+    },
+    {
+      "check": "CloudTrail event SHAP",
+      "result": "PASS",
+      "detail": {
+        "event": "syn-00022175",
+        "score": 0.7769955414694514,
+        "contributions": 14
+      }
+    },
+    {
+      "check": "CloudTrail CSV and PDF exports",
+      "result": "PASS",
+      "detail": "valid response"
+    },
+    {
+      "check": "Research catalog and HDFS model selector",
+      "result": "PASS",
+      "detail": [
+        "if_sequence_timing",
+        "if_sequence",
+        "lstm_sequence"
+      ]
+    },
+    {
+      "check": "HDFS 1,000-block replay if_sequence_timing",
+      "result": "PASS",
+      "detail": {
+        "flags": 8,
+        "decision_mismatches": 0
+      }
+    },
+    {
+      "check": "HDFS 1,000-block replay if_sequence",
+      "result": "PASS",
+      "detail": {
+        "flags": 15,
+        "decision_mismatches": 0
+      }
+    },
+    {
+      "check": "HDFS 1,000-block replay lstm_sequence",
+      "result": "PASS",
+      "detail": {
+        "flags": 28,
+        "decision_mismatches": 0
+      }
+    },
+    {
+      "check": "CloudTrail sample upload and invalid input rejection",
+      "result": "PASS",
+      "detail": {
+        "events": 4263,
+        "invalid_status": 400
+      }
+    },
+    {
+      "check": "Bundled Qwen3 genuine local generation",
+      "result": "PASS",
+      "detail": {
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "response": "Ready.",
+        "seconds": 3.66
+      }
+    },
+    {
+      "check": "Evidence-grounded CloudTrail chatbot",
+      "result": "PASS",
+      "detail": {
+        "status": "generated",
+        "generated": true,
+        "seconds": 41.53,
+        "answer": "The event was flagged due to unusual patterns: 100% errors in five-minute activity, a new source IP, 5 requests, and 4 seconds since last event\u2014all with positive SHAP contributions that increased anomaly risk. The score (0.777) exceeded the threshold (0.614) by 0.163. These features indicate abnormal behavior, but not confirmed malicious activity. A flag is a model detection of unusual patterns, not proof of attack."
+      }
+    },
+    {
+      "check": "Evidence-grounded HDFS chatbot",
+      "result": "PASS",
+      "detail": {
+        "status": "generated",
+        "generated": true,
+        "answer": "The thesis results show 28 flagged blocks (2.80%) out of 1,000 in the current HDFS analysis, with model flags only. Training used 402,543 blocks, excluding 11,787 failures. Validation and holdout sets were used to set thresholds. Precision, recall, and F1 were 67.56%, 66.97%, and 67.26% respectively, with PR-AUC 0.5416 and ROC-AUC 0.9282. Flags are model decisions, not confirmed attacks. SHAP is used in Isolation Forest for risk scoring, while LSTM uses reconstruction loss. All results are retrospective block-level detection, separate from CloudTrail."
+      }
+    }
+  ],
+  "status": "PASS"
+}

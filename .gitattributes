@@ -1,0 +1,2 @@
+# Preserve the verified source release byte-for-byte (no CRLF conversion).
+* -text

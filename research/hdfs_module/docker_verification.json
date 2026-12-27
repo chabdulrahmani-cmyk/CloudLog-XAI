@@ -1,0 +1,1196 @@
+{
+  "checked_at": "2026-12-23T00:40:45.0643574+05:00",
+  "source_experiment": "20261222T175312Z",
+  "replay": {
+    "if_sequence_timing": {
+      "rows": 1000,
+      "max_absolute_score_delta": 5.551115123125783E-17,
+      "prediction_mismatches": 0,
+      "source": "locked held-out thesis predictions"
+    },
+    "if_sequence": {
+      "rows": 1000,
+      "max_absolute_score_delta": 5.551115123125783E-17,
+      "prediction_mismatches": 0,
+      "source": "locked held-out thesis predictions"
+    },
+    "lstm_sequence": {
+      "rows": 1000,
+      "max_absolute_score_delta": 4.961683939264105E-07,
+      "prediction_mismatches": 0,
+      "source": "locked held-out thesis predictions"
+    }
+  },
+  "runs": [
+    {
+      "event": {
+        "block_id": "blk_-9182413948406078387",
+        "score": 0.7470705896961621,
+        "anomaly": true,
+        "threshold": 0.6435187062898816,
+        "event_count": 37,
+        "latency": 20333.0,
+        "sequence_preview": [
+          "E5",
+          "E5",
+          "E22",
+          "E5",
+          "E11",
+          "E9",
+          "E11",
+          "E9",
+          "E11",
+          "E9",
+          "E26",
+          "E26",
+          "E26",
+          "E25",
+          "E18",
+          "E5",
+          "E6",
+          "E16",
+          "E26",
+          "E26"
+        ],
+        "model": "if_sequence",
+        "base_risk": -12.517629840805299,
+        "risk": -4.309806365175065,
+        "contributions": [
+          {
+            "feature": "repeat_fraction",
+            "value": 0.1666666716337204,
+            "shap": 0.9333798491542351
+          },
+          {
+            "feature": "event_count",
+            "value": 37.0,
+            "shap": 0.9196315917135797
+          },
+          {
+            "feature": "switch_fraction",
+            "value": 0.8333333134651184,
+            "shap": 0.8743723251891972
+          },
+          {
+            "feature": "fraction_E23",
+            "value": 0.0,
+            "shap": 0.6362008990300091
+          },
+          {
+            "feature": "fraction_E11",
+            "value": 0.0810810774564743,
+            "shap": 0.5950176928444993
+          },
+          {
+            "feature": "fraction_E9",
+            "value": 0.0810810774564743,
+            "shap": 0.5763869640250354
+          },
+          {
+            "feature": "fraction_E22",
+            "value": 0.027027027681469917,
+            "shap": 0.45565865797764354
+          },
+          {
+            "feature": "fraction_E6",
+            "value": 0.0810810774564743,
+            "shap": 0.3982068764581732
+          },
+          {
+            "feature": "count_E25",
+            "value": 3.0,
+            "shap": 0.34945677180441775
+          },
+          {
+            "feature": "unique_events",
+            "value": 10.0,
+            "shap": 0.3367440138037323
+          },
+          {
+            "feature": "fraction_E16",
+            "value": 0.0810810774564743,
+            "shap": 0.3013482516517206
+          },
+          {
+            "feature": "fraction_E21",
+            "value": 0.0810810774564743,
+            "shap": 0.29898934720244197
+          },
+          {
+            "feature": "fraction_E18",
+            "value": 0.0810810774564743,
+            "shap": 0.2852586956580705
+          },
+          {
+            "feature": "count_E16",
+            "value": 3.0,
+            "shap": 0.2713323729434868
+          },
+          {
+            "feature": "count_E23",
+            "value": 0.0,
+            "shap": 0.25669971808647574
+          },
+          {
+            "feature": "count_E26",
+            "value": 9.0,
+            "shap": 0.16824462369659623
+          },
+          {
+            "feature": "count_E6",
+            "value": 3.0,
+            "shap": 0.16534498419057794
+          },
+          {
+            "feature": "count_E5",
+            "value": 6.0,
+            "shap": 0.16290667682160792
+          },
+          {
+            "feature": "fraction_E26",
+            "value": 0.2432432472705841,
+            "shap": 0.14661508444300939
+          },
+          {
+            "feature": "count_E18",
+            "value": 3.0,
+            "shap": 0.11903519649476332
+          },
+          {
+            "feature": "last_E26",
+            "value": 0.0,
+            "shap": 0.1153443937601803
+          },
+          {
+            "feature": "first_E22",
+            "value": 0.0,
+            "shap": -0.0774576267146979
+          },
+          {
+            "feature": "fraction_E5",
+            "value": 0.1621621549129486,
+            "shap": 0.0495282299880462
+          },
+          {
+            "feature": "fraction_E2",
+            "value": 0.0,
+            "shap": -0.04686518478833183
+          },
+          {
+            "feature": "count_E3",
+            "value": 0.0,
+            "shap": -0.03337598880745781
+          },
+          {
+            "feature": "count_E2",
+            "value": 0.0,
+            "shap": -0.03179847317233066
+          },
+          {
+            "feature": "first_E5",
+            "value": 1.0,
+            "shap": -0.02930853336146485
+          },
+          {
+            "feature": "fraction_E25",
+            "value": 0.0810810774564743,
+            "shap": 0.022178989195490637
+          },
+          {
+            "feature": "count_E21",
+            "value": 3.0,
+            "shap": 0.007534087681441438
+          },
+          {
+            "feature": "last_E21",
+            "value": 1.0,
+            "shap": -0.006067937984068891
+          },
+          {
+            "feature": "last_E9",
+            "value": 0.0,
+            "shap": -0.0032487643402701405
+          },
+          {
+            "feature": "fraction_E3",
+            "value": 0.0,
+            "shap": -0.0028117064464352206
+          },
+          {
+            "feature": "last_E11",
+            "value": 0.0,
+            "shap": -0.0025585601593300627
+          },
+          {
+            "feature": "count_E4",
+            "value": 0.0,
+            "shap": -0.0018190054596276973
+          },
+          {
+            "feature": "last_E2",
+            "value": 0.0,
+            "shap": -0.001768675408774786
+          },
+          {
+            "feature": "fraction_E20",
+            "value": 0.0,
+            "shap": -0.0007137025361779974
+          },
+          {
+            "feature": "fraction_E4",
+            "value": 0.0,
+            "shap": 0.0006209051214418329
+          },
+          {
+            "feature": "count_E20",
+            "value": 0.0,
+            "shap": -0.00041956412667193714
+          },
+          {
+            "feature": "count_E28",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "count_E27",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "fraction_E28",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "fraction_E27",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "first_E26",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "first_E25",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E22",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E3",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E4",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E20",
+            "value": 0.0,
+            "shap": -0.0
+          }
+        ],
+        "explanation": "Flagged as unusual. Score 0.7471; threshold 0.6435. Factors increasing risk: repeat_fraction = 0.167 (risk contribution +0.933); event_count = 37 (risk contribution +0.920); switch_fraction = 0.833 (risk contribution +0.874). Factors decreasing risk: first_E22 = 0 (risk contribution -0.077); fraction_E2 = 0 (risk contribution -0.047). SHAP explains model risk, not a proven fault or attack.",
+        "ground_truth": 0
+      },
+      "chat": {
+        "answer": "Flagged as unusual. Score 0.7471; threshold 0.6435. Factors increasing risk: repeat_fraction = 0.167 (risk contribution +0.933); event_count = 37 (risk contribution +0.920); switch_fraction = 0.833 (risk contribution +0.874). Factors decreasing risk: first_E22 = 0 (risk contribution -0.077); fraction_E2 = 0 (risk contribution -0.047). SHAP explains model risk, not a proven fault or attack.",
+        "evidence": [
+          "HDFS run 2dde078a | if_sequence | max_f1_on_validation",
+          "Block blk_-9182413948406078387",
+          "repeat_fraction = 0.1667; SHAP +0.9334",
+          "event_count = 37; SHAP +0.9196",
+          "switch_fraction = 0.8333; SHAP +0.8744",
+          "fraction_E23 = 0; SHAP +0.6362"
+        ]
+      },
+      "export_status": 200,
+      "run": {
+        "id": "2dde078a39b64d8ca56aeea593775135",
+        "filename": "heldout_demo.csv",
+        "model": "if_sequence",
+        "policy": "max_f1_on_validation",
+        "threshold": 0.6435187062898816,
+        "total": 1000,
+        "anomalies": 44,
+        "normal": 956,
+        "demo": true,
+        "importance": [
+          {
+            "feature": "first_E22",
+            "importance": 0.3505573616956908
+          },
+          {
+            "feature": "switch_fraction",
+            "importance": 0.2749939029157067
+          },
+          {
+            "feature": "first_E5",
+            "importance": 0.2736201509965028
+          },
+          {
+            "feature": "fraction_E23",
+            "importance": 0.26252690170725
+          },
+          {
+            "feature": "fraction_E21",
+            "importance": 0.19774071812955918
+          },
+          {
+            "feature": "repeat_fraction",
+            "importance": 0.1891853427879605
+          },
+          {
+            "feature": "fraction_E9",
+            "importance": 0.18271281440011408
+          },
+          {
+            "feature": "fraction_E22",
+            "importance": 0.1820711117624124
+          },
+          {
+            "feature": "unique_events",
+            "importance": 0.16450951371488423
+          },
+          {
+            "feature": "fraction_E2",
+            "importance": 0.16219223611728498
+          },
+          {
+            "feature": "event_count",
+            "importance": 0.16065615755316037
+          },
+          {
+            "feature": "count_E3",
+            "importance": 0.1547953065412687
+          },
+          {
+            "feature": "fraction_E3",
+            "importance": 0.14859895689378505
+          },
+          {
+            "feature": "fraction_E11",
+            "importance": 0.14249432988186864
+          },
+          {
+            "feature": "fraction_E26",
+            "importance": 0.13476887121396097
+          },
+          {
+            "feature": "count_E2",
+            "importance": 0.12903919819507664
+          },
+          {
+            "feature": "count_E23",
+            "importance": 0.11551026516624062
+          },
+          {
+            "feature": "fraction_E5",
+            "importance": 0.11490721157332781
+          },
+          {
+            "feature": "last_E21",
+            "importance": 0.10001916498125649
+          },
+          {
+            "feature": "count_E4",
+            "importance": 0.09533801605769536
+          },
+          {
+            "feature": "fraction_E4",
+            "importance": 0.05971078717354025
+          },
+          {
+            "feature": "count_E21",
+            "importance": 0.055191650452463235
+          },
+          {
+            "feature": "last_E26",
+            "importance": 0.028497348017331822
+          },
+          {
+            "feature": "last_E2",
+            "importance": 0.02540070782924746
+          },
+          {
+            "feature": "fraction_E6",
+            "importance": 0.006001142686544439
+          },
+          {
+            "feature": "count_E25",
+            "importance": 0.005791693579857094
+          },
+          {
+            "feature": "last_E9",
+            "importance": 0.005684079542172515
+          },
+          {
+            "feature": "count_E16",
+            "importance": 0.004411321716502681
+          },
+          {
+            "feature": "fraction_E18",
+            "importance": 0.004169585772895931
+          },
+          {
+            "feature": "count_E5",
+            "importance": 0.004157528936554664
+          },
+          {
+            "feature": "last_E11",
+            "importance": 0.0038365609094313208
+          },
+          {
+            "feature": "count_E6",
+            "importance": 0.0034823330051560416
+          },
+          {
+            "feature": "fraction_E16",
+            "importance": 0.00345726019253104
+          },
+          {
+            "feature": "fraction_E20",
+            "importance": 0.003400449143964576
+          },
+          {
+            "feature": "count_E26",
+            "importance": 0.003284459934046145
+          },
+          {
+            "feature": "count_E20",
+            "importance": 0.002903479648755843
+          },
+          {
+            "feature": "count_E18",
+            "importance": 0.0022237954757255854
+          },
+          {
+            "feature": "fraction_E25",
+            "importance": 0.0003491787840173168
+          },
+          {
+            "feature": "last_E20",
+            "importance": 1.3010426069826053E-20
+          },
+          {
+            "feature": "count_E28",
+            "importance": 0.0
+          },
+          {
+            "feature": "count_E27",
+            "importance": 0.0
+          },
+          {
+            "feature": "fraction_E28",
+            "importance": 0.0
+          },
+          {
+            "feature": "fraction_E27",
+            "importance": 0.0
+          },
+          {
+            "feature": "first_E26",
+            "importance": 0.0
+          },
+          {
+            "feature": "first_E25",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E22",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E3",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E4",
+            "importance": 0.0
+          }
+        ],
+        "sample_metrics": {
+          "labelled_failures": 33,
+          "precision": 0.3409090909090909,
+          "recall": 0.45454545454545453,
+          "f1": 0.38961038961038963,
+          "roc_auc": 0.8997210993074488,
+          "pr_auc": 0.17549080304655623
+        }
+      }
+    },
+    {
+      "event": {
+        "block_id": "blk_-9182413948406078387",
+        "score": 3.95695330645587,
+        "anomaly": true,
+        "threshold": 2.038410902023315,
+        "event_count": 37,
+        "latency": 20333.0,
+        "sequence_preview": [
+          "E5",
+          "E5",
+          "E22",
+          "E5",
+          "E11",
+          "E9",
+          "E11",
+          "E9",
+          "E11",
+          "E9",
+          "E26",
+          "E26",
+          "E26",
+          "E25",
+          "E18",
+          "E5",
+          "E6",
+          "E16",
+          "E26",
+          "E26"
+        ],
+        "model": "lstm_sequence",
+        "reconstruction": [
+          {
+            "position": 31,
+            "token": "E25",
+            "loss": 8.325199127197266
+          },
+          {
+            "position": 33,
+            "token": "E6",
+            "loss": 8.239511489868164
+          },
+          {
+            "position": 25,
+            "token": "E6",
+            "loss": 8.202213287353516
+          },
+          {
+            "position": 22,
+            "token": "E25",
+            "loss": 8.199840545654297
+          },
+          {
+            "position": 30,
+            "token": "E18",
+            "loss": 8.034028053283691
+          }
+        ],
+        "reconstruction_length": 37,
+        "truncated": false,
+        "explanation": "Flagged as unusual. Mean masked token reconstruction loss 3.9570; threshold 2.0384. The LSTM was trained on normal event sequences. Positions with high token loss were harder for the model to reconstruct. These are token-loss diagnostics, not SHAP or evidence of a specific attack.",
+        "ground_truth": 0
+      },
+      "chat": {
+        "answer": "Flagged as unusual. Mean masked token reconstruction loss 3.9570; threshold 2.0384. The LSTM was trained on normal event sequences. Positions with high token loss were harder for the model to reconstruct. These are token-loss diagnostics, not SHAP or evidence of a specific attack.",
+        "evidence": [
+          "HDFS run 6c47965d | lstm_sequence | max_f1_on_validation",
+          "Block blk_-9182413948406078387",
+          "Position 31: E25, token loss 8.3252",
+          "Position 33: E6, token loss 8.2395",
+          "Position 25: E6, token loss 8.2022",
+          "Position 22: E25, token loss 8.1998",
+          "Position 30: E18, token loss 8.0340"
+        ]
+      },
+      "export_status": 200,
+      "run": {
+        "id": "6c47965d41664b66ba7f8eb98ba69033",
+        "filename": "heldout_demo.csv",
+        "model": "lstm_sequence",
+        "policy": "max_f1_on_validation",
+        "threshold": 2.038410902023315,
+        "total": 1000,
+        "anomalies": 20,
+        "normal": 980,
+        "demo": true,
+        "importance": [],
+        "sample_metrics": {
+          "labelled_failures": 33,
+          "precision": 0.85,
+          "recall": 0.5151515151515151,
+          "f1": 0.6415094339622641,
+          "roc_auc": 0.8888784431700667,
+          "pr_auc": 0.41545787785048444
+        }
+      }
+    },
+    {
+      "event": {
+        "block_id": "blk_-9182413948406078387",
+        "score": 0.7201203303039599,
+        "anomaly": true,
+        "threshold": 0.5927224635940622,
+        "event_count": 37,
+        "latency": 20333.0,
+        "sequence_preview": [
+          "E5",
+          "E5",
+          "E22",
+          "E5",
+          "E11",
+          "E9",
+          "E11",
+          "E9",
+          "E11",
+          "E9",
+          "E26",
+          "E26",
+          "E26",
+          "E25",
+          "E18",
+          "E5",
+          "E6",
+          "E16",
+          "E26",
+          "E26"
+        ],
+        "model": "if_sequence_timing",
+        "base_risk": -12.004075717483074,
+        "risk": -4.85284653560997,
+        "contributions": [
+          {
+            "feature": "count_E26",
+            "value": 9.0,
+            "shap": 0.5266469710006867
+          },
+          {
+            "feature": "fraction_E11",
+            "value": 0.0810810774564743,
+            "shap": 0.5133522803433139
+          },
+          {
+            "feature": "event_count",
+            "value": 37.0,
+            "shap": 0.44296637065089955
+          },
+          {
+            "feature": "count_E23",
+            "value": 0.0,
+            "shap": 0.4409739402873644
+          },
+          {
+            "feature": "interval_count",
+            "value": 36.0,
+            "shap": 0.4219770479223021
+          },
+          {
+            "feature": "fraction_E21",
+            "value": 0.0810810774564743,
+            "shap": 0.4135108030659141
+          },
+          {
+            "feature": "fraction_E9",
+            "value": 0.0810810774564743,
+            "shap": 0.36063253972861803
+          },
+          {
+            "feature": "unique_events",
+            "value": 10.0,
+            "shap": 0.33502938175364316
+          },
+          {
+            "feature": "fraction_E22",
+            "value": 0.027027027681469917,
+            "shap": 0.31926520974522204
+          },
+          {
+            "feature": "repeat_fraction",
+            "value": 0.1666666716337204,
+            "shap": 0.3110983462556794
+          },
+          {
+            "feature": "switch_fraction",
+            "value": 0.8333333134651184,
+            "shap": 0.2912063348736891
+          },
+          {
+            "feature": "count_E18",
+            "value": 3.0,
+            "shap": 0.26923134488273504
+          },
+          {
+            "feature": "fraction_E23",
+            "value": 0.0,
+            "shap": 0.2635196119458996
+          },
+          {
+            "feature": "fraction_E25",
+            "value": 0.0810810774564743,
+            "shap": 0.2500695947160816
+          },
+          {
+            "feature": "fraction_E26",
+            "value": 0.2432432472705841,
+            "shap": 0.24261575615711103
+          },
+          {
+            "feature": "fraction_E6",
+            "value": 0.0810810774564743,
+            "shap": 0.21503258593069796
+          },
+          {
+            "feature": "zero_gap_fraction",
+            "value": 0.4444444477558136,
+            "shap": 0.21496992621379712
+          },
+          {
+            "feature": "latency",
+            "value": 20333.0,
+            "shap": 0.21261039398613635
+          },
+          {
+            "feature": "fraction_E16",
+            "value": 0.0810810774564743,
+            "shap": 0.20176717590037468
+          },
+          {
+            "feature": "fraction_E18",
+            "value": 0.0810810774564743,
+            "shap": 0.17943785375355376
+          },
+          {
+            "feature": "mean_gap",
+            "value": 564.8055419921875,
+            "shap": 0.14985958448763986
+          },
+          {
+            "feature": "count_E6",
+            "value": 3.0,
+            "shap": 0.14363861730593028
+          },
+          {
+            "feature": "total_gap",
+            "value": 20333.0,
+            "shap": 0.13923146301394024
+          },
+          {
+            "feature": "count_E25",
+            "value": 3.0,
+            "shap": 0.12456310968893683
+          },
+          {
+            "feature": "max_gap",
+            "value": 11251.0,
+            "shap": 0.11656418482928203
+          },
+          {
+            "feature": "std_gap",
+            "value": 2049.61962890625,
+            "shap": 0.09095913465540802
+          },
+          {
+            "feature": "count_E16",
+            "value": 3.0,
+            "shap": 0.07783339891108364
+          },
+          {
+            "feature": "fraction_E2",
+            "value": 0.0,
+            "shap": -0.04423236218238398
+          },
+          {
+            "feature": "fraction_E4",
+            "value": 0.0,
+            "shap": 0.04034775863358805
+          },
+          {
+            "feature": "count_E2",
+            "value": 0.0,
+            "shap": -0.03948648347528304
+          },
+          {
+            "feature": "fraction_E5",
+            "value": 0.1621621549129486,
+            "shap": 0.03448029647180579
+          },
+          {
+            "feature": "last_E21",
+            "value": 1.0,
+            "shap": -0.029582676643709505
+          },
+          {
+            "feature": "count_E3",
+            "value": 0.0,
+            "shap": -0.025326970194259144
+          },
+          {
+            "feature": "count_E21",
+            "value": 3.0,
+            "shap": -0.023382604788334677
+          },
+          {
+            "feature": "first_E22",
+            "value": 0.0,
+            "shap": -0.021341566868605236
+          },
+          {
+            "feature": "count_E4",
+            "value": 0.0,
+            "shap": 0.021193019848208813
+          },
+          {
+            "feature": "fraction_E3",
+            "value": 0.0,
+            "shap": -0.0175637507167712
+          },
+          {
+            "feature": "last_E26",
+            "value": 0.0,
+            "shap": -0.005019366911811696
+          },
+          {
+            "feature": "last_E2",
+            "value": 0.0,
+            "shap": -0.004620139703242144
+          },
+          {
+            "feature": "last_E9",
+            "value": 0.0,
+            "shap": -0.0037647991004677236
+          },
+          {
+            "feature": "first_E5",
+            "value": 1.0,
+            "shap": 0.0019674965992906674
+          },
+          {
+            "feature": "last_E11",
+            "value": 0.0,
+            "shap": -0.0011392414166904858
+          },
+          {
+            "feature": "count_E5",
+            "value": 6.0,
+            "shap": 0.000451085498402714
+          },
+          {
+            "feature": "fraction_E20",
+            "value": 0.0,
+            "shap": -0.00031347518257442597
+          },
+          {
+            "feature": "count_E20",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "count_E28",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "count_E27",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "fraction_E28",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "fraction_E27",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "first_E26",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "first_E25",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E22",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E3",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E4",
+            "value": 0.0,
+            "shap": -0.0
+          },
+          {
+            "feature": "last_E20",
+            "value": 0.0,
+            "shap": -0.0
+          }
+        ],
+        "explanation": "Flagged as unusual. Score 0.7201; threshold 0.5927. Factors increasing risk: count_E26 = 9 (risk contribution +0.527); fraction_E11 = 0.0811 (risk contribution +0.513); event_count = 37 (risk contribution +0.443). Factors decreasing risk: fraction_E2 = 0 (risk contribution -0.044); count_E2 = 0 (risk contribution -0.039). SHAP explains model risk, not a proven fault or attack.",
+        "ground_truth": 0
+      },
+      "chat": {
+        "answer": "Flagged as unusual. Score 0.7201; threshold 0.5927. Factors increasing risk: count_E26 = 9 (risk contribution +0.527); fraction_E11 = 0.0811 (risk contribution +0.513); event_count = 37 (risk contribution +0.443). Factors decreasing risk: fraction_E2 = 0 (risk contribution -0.044); count_E2 = 0 (risk contribution -0.039). SHAP explains model risk, not a proven fault or attack.",
+        "evidence": [
+          "HDFS run cb7fe39e | if_sequence_timing | max_f1_on_validation",
+          "Block blk_-9182413948406078387",
+          "count_E26 = 9; SHAP +0.5266",
+          "fraction_E11 = 0.08108; SHAP +0.5134",
+          "event_count = 37; SHAP +0.4430",
+          "count_E23 = 0; SHAP +0.4410"
+        ]
+      },
+      "export_status": 200,
+      "run": {
+        "id": "cb7fe39e229f4b1e933c75f63e129329",
+        "filename": "heldout_demo.csv",
+        "model": "if_sequence_timing",
+        "policy": "max_f1_on_validation",
+        "threshold": 0.5927224635940622,
+        "total": 1000,
+        "anomalies": 52,
+        "normal": 948,
+        "demo": true,
+        "importance": [
+          {
+            "feature": "first_E5",
+            "importance": 0.2095143999719959
+          },
+          {
+            "feature": "first_E22",
+            "importance": 0.20663985626585163
+          },
+          {
+            "feature": "fraction_E21",
+            "importance": 0.15572732733380423
+          },
+          {
+            "feature": "fraction_E11",
+            "importance": 0.14418049831127652
+          },
+          {
+            "feature": "max_gap",
+            "importance": 0.13890589849796584
+          },
+          {
+            "feature": "interval_count",
+            "importance": 0.12414553452821257
+          },
+          {
+            "feature": "std_gap",
+            "importance": 0.11610460140590925
+          },
+          {
+            "feature": "latency",
+            "importance": 0.11294542108309752
+          },
+          {
+            "feature": "switch_fraction",
+            "importance": 0.10781676168735546
+          },
+          {
+            "feature": "fraction_E2",
+            "importance": 0.10561366813102342
+          },
+          {
+            "feature": "last_E21",
+            "importance": 0.10429157691144804
+          },
+          {
+            "feature": "fraction_E3",
+            "importance": 0.10047277997360242
+          },
+          {
+            "feature": "count_E23",
+            "importance": 0.09851222547081039
+          },
+          {
+            "feature": "repeat_fraction",
+            "importance": 0.09798664104790217
+          },
+          {
+            "feature": "count_E3",
+            "importance": 0.09782136731188637
+          },
+          {
+            "feature": "unique_events",
+            "importance": 0.09724595223527939
+          },
+          {
+            "feature": "mean_gap",
+            "importance": 0.09678047665754744
+          },
+          {
+            "feature": "fraction_E9",
+            "importance": 0.09434248377227052
+          },
+          {
+            "feature": "fraction_E23",
+            "importance": 0.09429972477381865
+          },
+          {
+            "feature": "zero_gap_fraction",
+            "importance": 0.09008235807293281
+          },
+          {
+            "feature": "count_E2",
+            "importance": 0.08321545539720865
+          },
+          {
+            "feature": "fraction_E26",
+            "importance": 0.08010000200883911
+          },
+          {
+            "feature": "event_count",
+            "importance": 0.07843709543779528
+          },
+          {
+            "feature": "count_E21",
+            "importance": 0.07802308121587354
+          },
+          {
+            "feature": "fraction_E22",
+            "importance": 0.07620304109923681
+          },
+          {
+            "feature": "total_gap",
+            "importance": 0.07180329425836308
+          },
+          {
+            "feature": "fraction_E5",
+            "importance": 0.06868389850553511
+          },
+          {
+            "feature": "last_E26",
+            "importance": 0.054378146015551194
+          },
+          {
+            "feature": "count_E4",
+            "importance": 0.05295550981895113
+          },
+          {
+            "feature": "fraction_E4",
+            "importance": 0.017250260766015206
+          },
+          {
+            "feature": "last_E2",
+            "importance": 0.014378899110593932
+          },
+          {
+            "feature": "count_E26",
+            "importance": 0.007277750718912707
+          },
+          {
+            "feature": "last_E9",
+            "importance": 0.006571320903906848
+          },
+          {
+            "feature": "fraction_E16",
+            "importance": 0.004230390538016806
+          },
+          {
+            "feature": "fraction_E6",
+            "importance": 0.0033453799218377232
+          },
+          {
+            "feature": "fraction_E25",
+            "importance": 0.0032558600987951315
+          },
+          {
+            "feature": "count_E18",
+            "importance": 0.0030601843070421526
+          },
+          {
+            "feature": "fraction_E18",
+            "importance": 0.0029078634272339827
+          },
+          {
+            "feature": "count_E25",
+            "importance": 0.002801179845941994
+          },
+          {
+            "feature": "last_E11",
+            "importance": 0.002269131361435866
+          },
+          {
+            "feature": "count_E6",
+            "importance": 0.001823170692200208
+          },
+          {
+            "feature": "count_E16",
+            "importance": 0.0016698577349997822
+          },
+          {
+            "feature": "fraction_E20",
+            "importance": 0.0015710696637478271
+          },
+          {
+            "feature": "count_E5",
+            "importance": 0.00010431813538522159
+          },
+          {
+            "feature": "count_E20",
+            "importance": 0.0
+          },
+          {
+            "feature": "count_E28",
+            "importance": 0.0
+          },
+          {
+            "feature": "count_E27",
+            "importance": 0.0
+          },
+          {
+            "feature": "fraction_E28",
+            "importance": 0.0
+          },
+          {
+            "feature": "fraction_E27",
+            "importance": 0.0
+          },
+          {
+            "feature": "first_E26",
+            "importance": 0.0
+          },
+          {
+            "feature": "first_E25",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E22",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E3",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E4",
+            "importance": 0.0
+          },
+          {
+            "feature": "last_E20",
+            "importance": 0.0
+          }
+        ],
+        "sample_metrics": {
+          "labelled_failures": 33,
+          "precision": 0.3076923076923077,
+          "recall": 0.48484848484848486,
+          "f1": 0.3764705882352941,
+          "roc_auc": 0.8820782802168531,
+          "pr_auc": 0.1785851586267181
+        }
+      }
+    }
+  ],
+  "report_status": 200,
+  "cloudtrail_runs_preserved": 3
+}

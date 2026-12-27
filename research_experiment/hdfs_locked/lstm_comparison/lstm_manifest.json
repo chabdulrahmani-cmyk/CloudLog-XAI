@@ -1,0 +1,29 @@
+{
+  "baseline": "C:\\Thesis\\ThesisProject\\experiments_v2\\20261222T175312Z",
+  "dataset_sha256": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c",
+  "python": "3.12.10",
+  "torch": "2.16.0+cpu",
+  "device": "cpu",
+  "epochs": 5,
+  "train_normal_sample": 10000,
+  "max_sequence_length": 128,
+  "long_traces": "first 64 and last 64 events",
+  "seed": 42,
+  "elapsed_seconds": 33.278783559799194,
+  "test_rows": 86259,
+  "test_anomalies": 2525,
+  "metrics": {
+    "threshold": 1.8755120038986206,
+    "accuracy": 0.9809179332011733,
+    "precision_anomaly": 0.6755892928485817,
+    "recall_anomaly": 0.6697029702970297,
+    "f1_anomaly": 0.6726332537788385,
+    "roc_auc": 0.9282209055691917,
+    "pr_auc_average_precision": 0.5498156033852601,
+    "fpr": 0.009697375020899516,
+    "tn": 82922,
+    "fp": 812,
+    "fn": 834,
+    "tp": 1691
+  }
+}

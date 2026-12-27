@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "test": "Fresh extracted source project optional Qwen launch and evidence-backed HDFS chat",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "source_mode": "run_project.py --qwen --qwen-port (isolated local service)",
+  "llm_status": "generated",
+  "generated": true,
+  "seconds": 32.61,
+  "answer": "On the full 86,259-block original holdout using this model and policy, precision was 67.56%, recall 66.97%, F1 67.26%, trapezoidal PR-AUC 0.5416, ROC-AUC 0.9282. This is the historical verified benchmark, not the current upload.",
+  "llm_answer": "The thesis results show 28 flagged blocks (2.80%) out of 1,000 in the current HDFS analysis, using a threshold of 1.8755. This is a model flag, not a confirmed failure. Training used 402,543 blocks with 11,787 failures excluded. Validation and holdout sets were used to set thresholds. The model achieved 67.56% precision, 66.97% recall, and 67.26% F1 on the historical benchmark. Isolation Forest uses SHAP on isolation path length; LSTM uses token reconstruction loss. Flags are not confirmed attacks.",
+  "sample_total": 1000,
+  "sample_flagged": 28
+}

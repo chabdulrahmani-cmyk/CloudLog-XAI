@@ -1,0 +1,110 @@
+{
+  "source": "Cloud Log Sampling Dataset, Ariel Cyber Innovation Center, 2026, https://github.com/ArielCyber/cloud_log_sampling",
+  "source_test_url": "https://raw.githubusercontent.com/ArielCyber/cloud_log_sampling/main/TestOn/labeled_cloudtrail_a.zip",
+  "source_reference_url": "https://raw.githubusercontent.com/ArielCyber/cloud_log_sampling/main/TrainOn/base_a.zip",
+  "source_test_sha256": "d5dce3dbdb61ffb935e16cb4728aaca933daa42201a672dfad7387fd168f6eb0",
+  "source_reference_sha256": "01cf810464b0818d4fb2c42b468eeac26192c8a339e73200cbc27d7346f52f64",
+  "source_test_total": 24087,
+  "source_test_unique": 24079,
+  "source_reference_total": 16495,
+  "source_reference_unique": 16486,
+  "records_after_reference": 7315,
+  "post_reference_source_labeled_anomalies": 2585,
+  "cutoff_utc": "2026-02-20T14:28:53Z",
+  "reference_sha256": "a1ff542f7c060da1e042bb40cd2927b89ca17234717101c5ab488ff6976e1520",
+  "identity_aliases": 350,
+  "source_address_aliases": 358,
+  "parser_validated": true,
+  "files": [
+    {
+      "file": "CloudTrail_01.json",
+      "records": 731,
+      "source_labeled_anomalies": 542,
+      "source_labeled_benign": 189,
+      "start_utc": "2026-04-04T15:58:25Z",
+      "end_utc": "2026-04-04T16:11:18Z",
+      "sha256": "9be21a38b51ccd6a06d14d6dc96754ebf0c3cb8f4a09d57629bdf91109638bfe"
+    },
+    {
+      "file": "CloudTrail_02.json",
+      "records": 732,
+      "source_labeled_anomalies": 17,
+      "source_labeled_benign": 715,
+      "start_utc": "2026-04-04T16:11:18Z",
+      "end_utc": "2026-04-04T16:17:58Z",
+      "sha256": "a131982c50eb3f28ef74829a2a61bc2b374eafbe9d121d2a21625b55b6e9536d"
+    },
+    {
+      "file": "CloudTrail_03.json",
+      "records": 731,
+      "source_labeled_anomalies": 405,
+      "source_labeled_benign": 326,
+      "start_utc": "2026-04-04T16:17:58Z",
+      "end_utc": "2026-04-04T16:22:51Z",
+      "sha256": "2e795c6f58c5daa1f369cd610270c58ac9f1e7fb34f032541fdb7a77f421d81e"
+    },
+    {
+      "file": "CloudTrail_04.json",
+      "records": 732,
+      "source_labeled_anomalies": 155,
+      "source_labeled_benign": 577,
+      "start_utc": "2026-04-04T16:22:51Z",
+      "end_utc": "2026-04-04T16:30:28Z",
+      "sha256": "333dc08fb08fbfb798d88b96a52ea098cf5363fdff21ac6aebc5fb2cf7cf3c99"
+    },
+    {
+      "file": "CloudTrail_05.json",
+      "records": 731,
+      "source_labeled_anomalies": 485,
+      "source_labeled_benign": 246,
+      "start_utc": "2026-04-04T16:30:30Z",
+      "end_utc": "2026-04-04T16:40:27Z",
+      "sha256": "3e73a55b60f960025adb9741c479bf1fe5cc46060bdf7fb1d6cf1abe5aff2507"
+    },
+    {
+      "file": "CloudTrail_06.json",
+      "records": 732,
+      "source_labeled_anomalies": 26,
+      "source_labeled_benign": 706,
+      "start_utc": "2026-04-04T16:40:27Z",
+      "end_utc": "2026-04-04T16:48:25Z",
+      "sha256": "bc46e29ebef7a51cbb1b80b447fce7c9083328062b9fbd8f38e6e92a8b84d3cc"
+    },
+    {
+      "file": "CloudTrail_07.json",
+      "records": 731,
+      "source_labeled_anomalies": 705,
+      "source_labeled_benign": 26,
+      "start_utc": "2026-04-04T16:48:25Z",
+      "end_utc": "2026-04-04T16:52:06Z",
+      "sha256": "608bdca11b113d0d785b38442d8a412a4c6e511e304c635bd354190926a7430e"
+    },
+    {
+      "file": "CloudTrail_08.json",
+      "records": 732,
+      "source_labeled_anomalies": 117,
+      "source_labeled_benign": 615,
+      "start_utc": "2026-04-04T16:52:07Z",
+      "end_utc": "2026-04-04T16:55:34Z",
+      "sha256": "60176645d568198e3f75395a528797cd9c131e8154a61c18a877d46d6155ac48"
+    },
+    {
+      "file": "CloudTrail_09.json",
+      "records": 731,
+      "source_labeled_anomalies": 133,
+      "source_labeled_benign": 598,
+      "start_utc": "2026-04-04T16:55:35Z",
+      "end_utc": "2026-04-04T19:47:52Z",
+      "sha256": "6784ceb73d46b7253188975d2b0363c860fec7d0aaab93ee51d51a0816f92375"
+    },
+    {
+      "file": "CloudTrail_10.json",
+      "records": 732,
+      "source_labeled_anomalies": 0,
+      "source_labeled_benign": 732,
+      "start_utc": "2026-04-04T19:47:52Z",
+      "end_utc": "2026-04-04T23:52:53Z",
+      "sha256": "b26c5e341826220af353d2398545420149cce304c261ed1f0ee881c7ae0dc02d"
+    }
+  ]
+}

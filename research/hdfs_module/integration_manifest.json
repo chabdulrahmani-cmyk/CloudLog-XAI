@@ -1,0 +1,47 @@
+{
+  "source_experiment": "20261222T175312Z",
+  "dataset_sha256": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c",
+  "partitions": {
+    "train": {
+      "rows": 402543,
+      "fail": 11787
+    },
+    "validation": {
+      "rows": 86259,
+      "fail": 2526
+    },
+    "test": {
+      "rows": 86259,
+      "fail": 2525
+    }
+  },
+  "demo": {
+    "rows": 1000,
+    "known_failures": 33,
+    "selection": "Uniform random sample of original locked test predictions (seed 42), all input labels removed."
+  },
+  "extractor_sha256": "37571edf63b0f7616a77f1cbe9b57f079c78a0b56600b8221ac3b684910cf46a",
+  "assets_sha256": {
+    "confusion_matrices.png": "1f7f037629ee0da0b4326b8b9157c22a2b1f06fc4448ef95c7545b09befac3bf",
+    "feature_schema.json": "d696e6030d4bcab42ed775dc7e8e6d6cda21e862022b06e294eed9e07cd26338",
+    "full_heldout_predictions.csv": "7edbb80f267356a16f840d620eaf0f8fa91adb5b036d4fa93db276ae6cb5bd92",
+    "heldout_curves.png": "a2a8c16a7210dd5decdc260d901ece98af4b921ec3eb20e284d90b66877d1b40",
+    "heldout_demo.csv": "5aee3996662681dc5f31d286e19e9d0942ba7430f7283570cdda5d77f39aa839",
+    "heldout_demo_expected.csv": "abc2e4c895a14a9f8f79503ac6622751061beb27dfc30034fd7d68fcd157abd4",
+    "if_manifest.json": "7d3c5d9c127f1163bcb42e71de1e995159167d045afe534e414e9097d5ccc5b2",
+    "if_sequence.joblib": "e4cc755d138f2a20c5f5a856fb4b576f589ea1185a3d868d1d79dea915e2da82",
+    "if_sequence_timing.joblib": "94218c4d72b00dfbf241f0eb4efc3d17287fa96ca3c844d384b375104c583575",
+    "lstm_config.json": "ac5818b936c3aba9af45e79deba40b40c17d4b9b476e3895c65ede9fa3b273f7",
+    "lstm_learning_curve.png": "f03cde5fccf903ae1e8149926a236effa7be156b8ff9ea69331ba3c90013a684",
+    "lstm_manifest.json": "1f7bc7b46936148fc919f7f2c4814c13a1c31bb93da88e4d789a57fc9afd5763",
+    "lstm_weights.npz": "bb511281b05963ca0054d59438385e9b3c02c5d61ce388d4580a8a82e6ccdf02",
+    "metrics.csv": "9b0cd352243c211df045f587558a205b82aa5e77596cbc0b754835dbfe27b982",
+    "model_comparison.png": "7a06c5f27c6477da895179ddb21f560c76a836bede91bbe610506b1d394666fa",
+    "shap_importance.png": "8d37726937cb04b1ab0808a2b20ee93bdf91179733aa18489bc92616f0715a24",
+    "shap_summary.csv": "75c7a448d34d6ccd3cadf6ebbe2240878442b6c87feba29599b8f1f22ec88f2c",
+    "thesis_results.docx": "4bd6a3a8ed25014687f41afd60c03b3af1b8b8ffeb0feb87781004767485d6f1",
+    "thesis_results.pdf": "3ebb1c18c820cf99e13739f723aead7f59788702c9b04ff34184f1e6f3892491",
+    "threshold_tradeoffs.csv": "ca05df61e4f73a3a75de35cec6de9040a37ae7500336772a9a8ef8cc4d7445db"
+  },
+  "model_origin": "Original trained Isolation Forest artifacts and original LSTM checkpoint parameters; no retraining."
+}

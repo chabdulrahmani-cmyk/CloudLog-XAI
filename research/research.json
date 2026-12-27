@@ -1,0 +1,112 @@
+{
+  "note": "Synthetic CloudTrail results do not establish real-world attack detection. HDFS results are imported unchanged from verified thesis experiments. Both use held-out predictions.",
+  "cloudtrail": {
+    "description": "2,267 warm-up profile; 9,072 model training; 3,232 validation; 4,263 test events including 250 injected labels. Fresh final test generated with seed 73; threshold calibrated on normal validation at 2%.",
+    "metrics": [
+      {
+        "model": "Isolation Forest",
+        "precision": 0.7492354740061162,
+        "recall": 0.98,
+        "f1": 0.8492201039861352,
+        "pr_auc": 0.9604218776137255,
+        "average_precision": 0.9618605092669048,
+        "roc_auc": 0.9975818589583852,
+        "fpr": 0.02043359082980314,
+        "tn": 3931,
+        "fp": 82,
+        "fn": 5,
+        "tp": 245
+      },
+      {
+        "model": "Rule baseline",
+        "precision": 0.8369098712446352,
+        "recall": 0.78,
+        "f1": 0.8074534161490683,
+        "pr_auc": 0.8115982095664964,
+        "average_precision": 0.6860984696813954,
+        "roc_auc": 0.8858853725392474,
+        "fpr": 0.00946922501868926,
+        "tn": 3975,
+        "fp": 38,
+        "fn": 55,
+        "tp": 195
+      }
+    ],
+    "scenario": [
+      {
+        "scenario": "brute_force",
+        "total": 60,
+        "detected": 60,
+        "recall": 1.0,
+        "rule_detected": 50
+      },
+      {
+        "scenario": "data_exfiltration",
+        "total": 125,
+        "detected": 120,
+        "recall": 0.96,
+        "rule_detected": 80
+      },
+      {
+        "scenario": "privilege_escalation",
+        "total": 25,
+        "detected": 25,
+        "recall": 1.0,
+        "rule_detected": 25
+      },
+      {
+        "scenario": "unusual_hour",
+        "total": 40,
+        "detected": 40,
+        "recall": 1.0,
+        "rule_detected": 40
+      }
+    ]
+  },
+  "hdfs": {
+    "description": "86,259 held-out HDFS blocks; preset 1% normal-validation false-positive target. Existing experiment, not retrained by CloudLog XAI.",
+    "source_sha256": "9b0cd352243c211df045f587558a205b82aa5e77596cbc0b754835dbfe27b982",
+    "metrics": [
+      {
+        "model": "if_sequence",
+        "precision": 0.1088139281828074,
+        "recall": 0.0396039603960396,
+        "f1": 0.0580720092915214,
+        "pr_auc": 0.1948735065974952,
+        "roc_auc": 0.9139906355983008
+      },
+      {
+        "model": "if_sequence_timing",
+        "precision": 0.008225616921269,
+        "recall": 0.0027722772277227,
+        "f1": 0.0041469194312796,
+        "pr_auc": 0.2202033019229275,
+        "roc_auc": 0.9129213584649362
+      },
+      {
+        "model": "latency_baseline",
+        "precision": 0.5543920884235021,
+        "recall": 0.3774257425742574,
+        "f1": 0.4491046182846371,
+        "pr_auc": 0.3289837659333646,
+        "roc_auc": 0.6353058613000575
+      },
+      {
+        "model": "always_normal",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pr_auc": null,
+        "roc_auc": 0.5
+      },
+      {
+        "model": "lstm_sequence",
+        "precision": 0.6755892928485817,
+        "recall": 0.6697029702970297,
+        "f1": 0.6726332537788385,
+        "pr_auc": 0.5415812067444269,
+        "roc_auc": 0.9282209055691916
+      }
+    ]
+  }
+}

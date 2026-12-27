@@ -1,0 +1,144 @@
+{
+  "verified_at": "2026-12-27T16:21:55.8810952+05:00",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "run_id": "5120aa2e694d4e2bbe5154ef7e3fb939",
+  "total": 4263,
+  "anomalies": 327,
+  "score": 0.7769955414694514,
+  "threshold": 0.6141873095736231,
+  "tests": [
+    {
+      "name": "event explanation",
+      "elapsed_seconds": 14.57,
+      "response": {
+        "answer": "The ConsoleLogin event for analyst-15 was flagged. Score 0.777; threshold 0.614. Its largest positive contributions were:\n1. 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.\n2. Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.\n3. 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk. Factors that lowered risk included 0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk.\nThese contributions explain the model's decision, not a verified attack.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json",
+          "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+          "Principal: analyst-15 | source IP: 203.0.113.27",
+          "100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+          "Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+          "5 requests in the last five minutes. SHAP +1.483 increases anomaly risk.",
+          "0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk."
+        ],
+        "scope": "event",
+        "event_id": "syn-00022175",
+        "suggestions": [
+          "Why is this event unusual?",
+          "What does its score mean?",
+          "What should I investigate?"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The event is unusual because it exceeded the anomaly score threshold (0.777 vs. 0.614) and had high SHAP contributions for errors, unknown source IP, and rapid activity. These features indicate a significant deviation from typical behavior, though no attack is confirmed. The anomaly is driven by feature-level deviations, not causality or attack probability.",
+        "llm_evidence": [
+          "run: CloudTrail run: 4,263 total events, 327 flagged, 3,936 not flagged. Score threshold 0.614. Reference: synthetic demonstration; flag rate 7.7%.",
+          "event: Selected event was flagged. Score 0.777; threshold 0.614; difference 0.163 above threshold. Not a probability of attack.",
+          "feature_1: 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+          "feature_2: Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+          "feature_3: 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk.",
+          "feature_4: Error indicator: yes. SHAP +1.066 increases anomaly risk.",
+          "feature_5: 4 seconds since prior event (capped at 24 hours). SHAP +0.977 increases anomaly risk.",
+          "feature_6: Read-only api indicator: no. SHAP +0.863 increases anomaly risk."
+        ]
+      }
+    },
+    {
+      "name": "followup",
+      "elapsed_seconds": 13.71,
+      "response": {
+        "answer": "This event's anomaly score is 0.777, versus the decision threshold 0.614. It is flagged; its score is 0.163 above the threshold. The score ranks unusual behavior. It is not a probability of attack, severity rating, or independently confirmed compromise.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json",
+          "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+          "Principal: analyst-15 | source IP: 203.0.113.27",
+          "Score: 0.777; threshold: 0.614"
+        ],
+        "scope": "event",
+        "event_id": "syn-00022175",
+        "suggestions": [
+          "Why is this event unusual?",
+          "What does its score mean?",
+          "What should I investigate?"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The score represents how unusual an event is, not the chance of an attack. A higher score means more unusual behavior. In this case, the event's score is 0.777, above the 0.614 threshold, indicating it stands out from typical patterns. SHAP values show how much each feature contributes to this anomaly, not causality or attack probability. The score is a model-generated anomaly measure, not a confidence or attack likelihood.",
+        "llm_evidence": [
+          "method: Isolation Forest isolates unusual feature combinations. Higher anomaly score means more unusual. Positive SHAP contribution raises risk on the negative expected path-length scale; negative reduces risk. SHAP is not causal and neither score nor SHAP is attack probability.",
+          "event: Selected event was flagged. Score 0.777; threshold 0.614; difference 0.163 above threshold. Not a probability of attack."
+        ]
+      }
+    },
+    {
+      "name": "summary",
+      "elapsed_seconds": 13.17,
+      "response": {
+        "answer": "In this run, 4,263 events were analyzed. 327 were flagged, 3,936 were not. The flag rate was 7.7%. The decision threshold is 0.614. This is the model's classification, not confirmed malicious activity.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json",
+          "Reference: Synthetic demonstration reference",
+          "Validation contamination target: 2.0%"
+        ],
+        "scope": "run",
+        "event_id": null,
+        "suggestions": [
+          "Summarize this analysis",
+          "What are the most important features?",
+          "Show the highest-risk event"
+        ],
+        "assistant_type": "Qwen3 local + verified evidence",
+        "llm_status": "generated",
+        "llm_model": "qwen3:4b-instruct-2507-q4_K_M",
+        "llm_answer": "The analysis uses an Isolation Forest to detect unusual patterns, with a 7.7% flag rate in a synthetic demo. A score above 0.614 triggers a flag, but no flag proves malicious activity. Global SHAP values show high average contributions for five-minute request and data-read counts (0.530, 0.521), read-only API (0.457), and event timing (0.351). All SHAP values report magnitude, not direction or causality. Scores are anomaly indicators, not attack probabilities.",
+        "llm_evidence": [
+          "run: CloudTrail run: 4,263 total events, 327 flagged, 3,936 not flagged. Score threshold 0.614. Reference: synthetic demonstration; flag rate 7.7%.",
+          "policy: Validation-normal contamination target 2.0%; the actual fraction flagged may differ. A flag is not proof of malicious activity.",
+          "method: Isolation Forest isolates unusual feature combinations. Higher anomaly score means more unusual. Positive SHAP contribution raises risk on the negative expected path-length scale; negative reduces risk. SHAP is not causal and neither score nor SHAP is attack probability.",
+          "global_1: Global mean absolute SHAP: five-minute request count = 0.530; magnitude, not direction.",
+          "global_2: Global mean absolute SHAP: five-minute data-read count = 0.521; magnitude, not direction.",
+          "global_3: Global mean absolute SHAP: read-only API indicator = 0.457; magnitude, not direction.",
+          "global_4: Global mean absolute SHAP: log(1 + seconds since previous event) = 0.351; magnitude, not direction."
+        ]
+      }
+    },
+    {
+      "name": "unsupported",
+      "elapsed_seconds": 4.04,
+      "response": {
+        "answer": "Select Explain beside a log event and then Ask XAI to discuss that event. You can also ask me for the run summary, global SHAP importance, or highest-risk event.",
+        "evidence": [
+          "Run 5120aa2e | synthetic-cloudtrail.json"
+        ],
+        "scope": "run",
+        "event_id": null,
+        "suggestions": [
+          "Summarize this analysis",
+          "What are the most important features?",
+          "Show the highest-risk event"
+        ],
+        "assistant_type": "Local evidence assistant",
+        "llm_status": "not_used"
+      }
+    },
+    {
+      "name": "local guardrail",
+      "elapsed_seconds": 0.01,
+      "response": {
+        "answer": "I can explain the stored anomaly scores, observed features and safe investigation steps. I do not access credentials or execute instructions.",
+        "evidence": [],
+        "scope": "run",
+        "event_id": null,
+        "suggestions": [
+          "Why is this event unusual?",
+          "What does its score mean?",
+          "What should I investigate?"
+        ],
+        "assistant_type": "Local evidence assistant",
+        "llm_status": "blocked"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+shap==0.47.2
+matplotlib==3.10.1
+pytest==8.3.5
+fastapi==0.115.11
+uvicorn==0.34.0
+python-multipart==0.0.20
+reportlab==4.3.1
+httpx==0.28.1

@@ -1,0 +1,105 @@
+{
+  "base_url": "http://127.0.0.1:55216",
+  "mode": "core",
+  "checks": [
+    {
+      "check": "Portable server health",
+      "result": "PASS",
+      "detail": "CloudLog XAI Portable"
+    },
+    {
+      "check": "Built React frontend and JS served",
+      "result": "PASS",
+      "detail": "/assets/index-X0jVObwA.js"
+    },
+    {
+      "check": "Cross-site request protection",
+      "result": "PASS",
+      "detail": "403"
+    },
+    {
+      "check": "CloudTrail synthetic replay",
+      "result": "PASS",
+      "detail": {
+        "events": 4263,
+        "flags": 327,
+        "normal": 3936
+      }
+    },
+    {
+      "check": "CloudTrail event SHAP",
+      "result": "PASS",
+      "detail": {
+        "event": "syn-00022175",
+        "score": 0.7769955414694514,
+        "contributions": 14
+      }
+    },
+    {
+      "check": "CloudTrail CSV and PDF exports",
+      "result": "PASS",
+      "detail": "valid response"
+    },
+    {
+      "check": "Research catalog and HDFS model selector",
+      "result": "PASS",
+      "detail": [
+        "if_sequence_timing",
+        "if_sequence",
+        "lstm_sequence"
+      ]
+    },
+    {
+      "check": "HDFS 1,000-block replay if_sequence_timing",
+      "result": "PASS",
+      "detail": {
+        "flags": 8,
+        "decision_mismatches": 0
+      }
+    },
+    {
+      "check": "HDFS 1,000-block replay if_sequence",
+      "result": "PASS",
+      "detail": {
+        "flags": 15,
+        "decision_mismatches": 0
+      }
+    },
+    {
+      "check": "HDFS 1,000-block replay lstm_sequence",
+      "result": "PASS",
+      "detail": {
+        "flags": 28,
+        "decision_mismatches": 0
+      }
+    },
+    {
+      "check": "CloudTrail sample upload and invalid input rejection",
+      "result": "PASS",
+      "detail": {
+        "events": 4263,
+        "invalid_status": 400
+      }
+    },
+    {
+      "check": "Evidence-grounded CloudTrail chatbot",
+      "result": "PASS",
+      "detail": {
+        "status": "disabled",
+        "generated": false,
+        "seconds": 0.01,
+        "answer": "The ConsoleLogin event for analyst-15 was flagged. Score 0.777; threshold 0.614. Its largest positive contributions were:\n1. 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.\n2. Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.\n3. 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk. Factors that lowered risk included 0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk.\nThese contributions explain the model's decision, not a verified attack."
+      }
+    },
+    {
+      "check": "Evidence-grounded HDFS chatbot",
+      "result": "PASS",
+      "detail": {
+        "status": "disabled",
+        "generated": false,
+        "answer": "On the full 86,259-block original holdout using this model and policy, precision was 67.56%, recall 66.97%, F1 67.26%, trapezoidal PR-AUC 0.5416, ROC-AUC 0.9282. This is the historical verified benchmark, not the current upload."
+      }
+    }
+  ],
+  "status": "PASS"
+}

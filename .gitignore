@@ -1,0 +1,13 @@
+.venv/
+.venv-research/
+node_modules/
+storage/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite3
+*.db
+.env
+.env.*
+data/Event_traces.csv
+new_runs/

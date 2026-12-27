@@ -1,0 +1,132 @@
+{
+  "checked_at": "2026-12-23T00:31:22.1222411+05:00",
+  "run": "ac23d1e265724a8aa1e9f3a9e2e9fd24",
+  "event": "syn-00022175",
+  "run_summary": {
+    "answer": "In this run, 4,263 events were analyzed. 873 were flagged, 3,390 were not. The flag rate was 20.5%. The decision threshold is 0.507. This is the model's classification, not confirmed malicious activity.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "Reference: Synthetic demonstration reference",
+      "Validation contamination target: 15.3%"
+    ],
+    "scope": "run",
+    "event_id": null,
+    "suggestions": [
+      "Summarize this analysis",
+      "What are the most important features?",
+      "Show the highest-risk event"
+    ],
+    "assistant_type": "Local evidence assistant"
+  },
+  "highest": {
+    "answer": "The ConsoleLogin event for analyst-15 was flagged. Score 0.777; threshold 0.507. Its largest positive contributions were:\n1. 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.\n2. Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.\n3. 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk. Factors that lowered risk included 0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk.\nThese contributions explain the model's decision, not a verified attack.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+      "Principal: analyst-15 | source IP: 203.0.113.27",
+      "100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+      "Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+      "5 requests in the last five minutes. SHAP +1.483 increases anomaly risk.",
+      "0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk."
+    ],
+    "scope": "event",
+    "event_id": "syn-00022175",
+    "suggestions": [
+      "Why is this event unusual?",
+      "What does its score mean?",
+      "What should I investigate?"
+    ],
+    "assistant_type": "Local evidence assistant"
+  },
+  "explanation": {
+    "answer": "The ConsoleLogin event for analyst-15 was flagged. Score 0.777; threshold 0.507. Its largest positive contributions were:\n1. 100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.\n2. Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.\n3. 5 requests in the last five minutes. SHAP +1.483 increases anomaly risk. Factors that lowered risk included 0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk.\nThese contributions explain the model's decision, not a verified attack.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+      "Principal: analyst-15 | source IP: 203.0.113.27",
+      "100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+      "Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+      "5 requests in the last five minutes. SHAP +1.483 increases anomaly risk.",
+      "0 data-read calls in the last five minutes. SHAP -0.126 decreases anomaly risk."
+    ],
+    "scope": "event",
+    "event_id": "syn-00022175",
+    "suggestions": [
+      "Why is this event unusual?",
+      "What does its score mean?",
+      "What should I investigate?"
+    ],
+    "assistant_type": "Local evidence assistant"
+  },
+  "investigation": {
+    "answer": "The evidence identifies unusual activity, not a confirmed attack. Suggested investigation steps:\n1. Review authentication history for the same principal and source IP; confirm whether failures were expected.\n2. Check whether the IP is an approved network, VPN, or known user location.\n3. Compare the burst of activity with the user's usual workload and related logs.\n4. Correlate with other authorized cloud audit sources before deciding whether to escalate.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+      "Principal: analyst-15 | source IP: 203.0.113.27",
+      "100.0% of this user's events in the last five minutes had errors. SHAP +1.638 increases anomaly risk.",
+      "Source IP was not seen for this user in the reference. SHAP +1.626 increases anomaly risk.",
+      "5 requests in the last five minutes. SHAP +1.483 increases anomaly risk."
+    ],
+    "scope": "event",
+    "event_id": "syn-00022175",
+    "suggestions": [
+      "Why is this event unusual?",
+      "What does its score mean?",
+      "What should I investigate?"
+    ],
+    "assistant_type": "Local evidence assistant"
+  },
+  "score": {
+    "answer": "This event's anomaly score is 0.777, versus the decision threshold 0.507. It is flagged; its score is 0.270 above the threshold. The score ranks unusual behavior. It is not a probability of attack, severity rating, or independently confirmed compromise.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+      "Principal: analyst-15 | source IP: 203.0.113.27",
+      "Score: 0.777; threshold: 0.507"
+    ],
+    "scope": "event",
+    "event_id": "syn-00022175",
+    "suggestions": [
+      "Why is this event unusual?",
+      "What does its score mean?",
+      "What should I investigate?"
+    ],
+    "assistant_type": "Local evidence assistant"
+  },
+  "global_importance": {
+    "answer": "Across this analysis, these features had the largest average impact on the model. Mean absolute SHAP measures magnitude, not whether a feature raises or lowers risk. An individual event may differ.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "five-minute request count: mean absolute SHAP 0.530",
+      "five-minute data-read count: mean absolute SHAP 0.521",
+      "read-only API indicator: mean absolute SHAP 0.457",
+      "log(1 + seconds since previous event): mean absolute SHAP 0.351",
+      "API rarity (1 minus reference frequency): mean absolute SHAP 0.321"
+    ],
+    "scope": "run",
+    "event_id": null,
+    "suggestions": [
+      "Summarize this analysis",
+      "What are the most important features?",
+      "Show the highest-risk event"
+    ],
+    "assistant_type": "Local evidence assistant"
+  },
+  "unknown_question": {
+    "answer": "I don't have enough verified context to answer that question. I can explain why this event was flagged, its score, individual SHAP features, or safe investigation steps. Try one of the suggested questions.",
+    "evidence": [
+      "Run ac23d1e2 | sample-cloudtrail.json.gz",
+      "Event syn-00022175 | ConsoleLogin | 2025-01-27T13:21:16+00:00",
+      "Principal: analyst-15 | source IP: 203.0.113.27"
+    ],
+    "scope": "event",
+    "event_id": "syn-00022175",
+    "suggestions": [
+      "Why is this event unusual?",
+      "What does its score mean?",
+      "What should I investigate?"
+    ],
+    "assistant_type": "Local evidence assistant"
+  }
+}
